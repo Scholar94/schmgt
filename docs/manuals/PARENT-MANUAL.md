@@ -1,0 +1,2 @@
+# Parent / guardian manual
+Join using your school ID and invitation code, or claim additional children anytime on **My children** using a `PAR-...` parent link code from the school office. For each linked child, you can view published results, term progression, printable report cards, attendance, approved remarks, homework, approved lesson notes, shared resources, class/exam timetables, upcoming events, fee balances/receipts, and send messages directly to the school and teachers.

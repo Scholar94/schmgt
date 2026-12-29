@@ -1,0 +1,6 @@
+{
+  "name": "ScholarSuite Education ERP",
+  "description": "Multi-tenant school management platform for administration, teaching, learning, CBT examinations, finance, library, and protected document storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

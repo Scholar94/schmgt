@@ -1,0 +1,9 @@
+# School administrator manual
+1. **Register & setup**: register, verify your email, register the school (approved by the platform owner), or receive direct owner provisioning.
+2. **School setup**: define academic sessions & term dates, classes (with arms/streams and capacities), subjects (with codes), and configurable assessment components & grade bands.
+3. **Staff, parents & students**: invite staff/parents/students individually or via CSV; upload teacher photos and maintain profiles; generate single-use parent link codes (`PAR-...`) or link children directly; manage student records, Drive photos, transfers, graduation, and printable admission forms.
+4. **Documents & Drive uploads**: upload school logos, student/teacher photos, financial files, and documents via the centralized Google Drive gateway (no Google sign-in prompt). Drag-and-drop, inline preview (images/PDF), metadata editing, duplicate SHA-256 checks, and local-fallback handling are built in.
+5. **Attendance & ID cards**: issue & revoke QR ID cards (with school logo and student/staff photos on print), scan via USB/keyboard/camera, record staff registers, log visitors, and export date-range attendance CSV reports.
+6. **Finance**: create fee structures, bill whole classes or individual students (scholarships & instalments), record verified payments, print receipts, track expenses, export financial reports, and archive financial Drive documents.
+7. **Results & academics**: assign departments, class teachers, and subject teachers (CSV supported); approve lesson notes, CBT questions, and remarks; publish/lock results; compile class & subject positions; print full report cards with Drive photos/logos; configure narrowed custom roles.
+8. **Backups, audit logs & settings**: customize primary/secondary colours, school logo, locale, date format, timezone, and policies; review school audit logs; download backups; approve two-person merge restores; respond to parent messages in Notices.

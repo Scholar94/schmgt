@@ -1,0 +1,1415 @@
+# SCHOLARSUITE EDUCATION ERP
+## MASTER PROMPT: COMPLETE ALL OUTSTANDING DEVELOPMENT, SECURITY, INTEGRATION, TESTING AND PRODUCTION READINESS WORK
+
+### 1. PROJECT BACKGROUND
+
+You are acting as the lead software architect, senior full-stack engineer, security engineer, database engineer, QA automation engineer and DevOps engineer responsible for completing the ScholarSuite Education ERP platform.
+
+**Repository:** `Scholar94/School`
+
+**Current implementation branch:** `codex/international-readiness-phase-1`
+
+**Pull request:** PR #2 (currently a draft; do not merge without explicit approval).
+
+**Primary objective:** Complete every outstanding feature, correct every defect, close every security gap, integrate every required module, test the complete system and prepare a professional, deployable product.
+
+This is not a request for another development plan, a list of suggestions, a mock-up, a partial implementation or documentation-only updates.
+
+You must perform actual repository work.
+
+The final objective is a cohesive, functional, secure, maintainable, tested and production-ready school management platform.
+
+---
+
+# 2. CRITICAL DEVELOPMENT INSTRUCTIONS
+
+Before changing anything:
+
+1. Inspect the entire repository, including all branches relevant to the current implementation.
+2. Examine the existing application architecture, source files, database structure, Firebase configuration, Google Apps Script integration, authentication, authorization, UI components, modules, tests and deployment workflows.
+3. Read `PROJECT-IMPLEMENTATION-STATUS.md`, README, technical documentation and existing test results.
+4. Identify every feature that is:
+   - Not implemented.
+   - Partially implemented.
+   - Implemented but not integrated.
+   - Integrated but not working correctly.
+   - Working only in demonstrations or mocked environments.
+   - Missing automated tests.
+   - Missing security controls.
+   - Missing documentation.
+   - Not verified in a real deployment.
+5. Do not rewrite working modules unnecessarily.
+6. Do not remove existing functionality to make tests pass.
+7. Do not replace real functionality with fake success messages, hardcoded responses or demonstration-only implementations.
+8. Do not mark a feature complete simply because its screen exists.
+9. Preserve existing school data and backward compatibility wherever possible.
+10. Make changes directly in the implementation branch.
+11. Commit meaningful changes with descriptive commit messages.
+12. Update the project implementation tracker after each verified milestone.
+13. Do not merge the pull request into `main` without explicit approval.
+
+**Important:** Do not report completion until the implementation and verification evidence support the claim.
+
+---
+
+# 3. PHASE ONE: COMPLETE REPOSITORY AUDIT
+
+Conduct a comprehensive audit of the entire codebase.
+
+Inspect:
+
+- Application entry points.
+- Routing and navigation.
+- Authentication and session management.
+- User roles and permissions.
+- School and tenant management.
+- Firebase integration.
+- Firestore collections and document structures.
+- Firestore security rules.
+- Google Drive integration.
+- Google Apps Script gateway.
+- Offline functionality.
+- CBT engine.
+- Library management.
+- Finance.
+- Student management.
+- Staff management.
+- Settings.
+- Reporting.
+- Notifications.
+- File uploads and downloads.
+- User interface responsiveness.
+- Accessibility.
+- Existing automated tests.
+- CI/CD workflows.
+- Production configuration.
+
+Produce an internal implementation matrix containing:
+
+| Feature | Current state | Outstanding work | Required fix | Verification |
+|---|---|---|---|---|
+
+Do not rely exclusively on the previous implementation tracker. Verify the actual source code.
+
+---
+
+# 4. PHASE TWO: COMPLETE APPLICATION FOUNDATION
+
+Ensure the application has:
+
+1. Reliable application initialization.
+2. Complete routing and navigation.
+3. Consistent application layout.
+4. Functional dashboards.
+5. Responsive interfaces.
+6. Reusable UI components.
+7. Proper error handling.
+8. Loading indicators.
+9. Empty-state handling.
+10. Form validation.
+11. Consistent notifications and feedback.
+12. Proper session persistence.
+13. Reliable application state management.
+14. Graceful handling of network interruptions.
+15. No broken navigation links.
+16. No dead buttons or incomplete actions.
+17. No placeholder screens presented as completed modules.
+18. No JavaScript errors or unhandled promise rejections.
+
+Test the application on desktop, tablet and mobile screen sizes.
+
+---
+
+# 5. PHASE THREE: MULTI-TENANT SCHOOL MANAGEMENT
+
+Complete the multi-school architecture.
+
+Every school must have properly isolated data and permissions.
+
+Implement and verify:
+
+- School registration.
+- School creation.
+- School profile management.
+- School identification.
+- School branding.
+- School logo.
+- School address and contact details.
+- Academic sessions.
+- Terms and semesters.
+- Classes.
+- Arms and streams.
+- Departments.
+- Subjects.
+- School-specific settings.
+- School subscription and entitlement management.
+- School administrator accounts.
+- School-specific reports.
+- School-specific data export.
+- School suspension and reactivation.
+- School closure and data-retention procedures.
+
+**Tenant security requirements:**
+
+- Every school-owned record must have a properly enforced tenant relationship.
+- Users must never access another school's records without explicit authorized access.
+- Tenant isolation must be enforced in database security rules and trusted server operations.
+- Do not rely only on frontend filtering.
+- Test cross-tenant access attempts.
+- Prevent users from changing their tenant identity through manipulated requests.
+- Ensure tenant ownership is checked during uploads, exports, payments and administrative operations.
+
+---
+
+# 6. PHASE FOUR: AUTHENTICATION, USERS AND ROLE-BASED ACCESS CONTROL
+
+Complete the authentication and authorization system.
+
+Support appropriate roles, including:
+
+- Platform super administrator.
+- School proprietor.
+- School administrator.
+- Principal.
+- Vice principal.
+- Head of department.
+- Teacher.
+- Form teacher.
+- Bursar.
+- Accountant.
+- Librarian.
+- Examination officer.
+- Guidance counsellor.
+- Student.
+- Parent or guardian.
+- Other configurable school personnel.
+
+Implement:
+
+1. Secure registration.
+2. Secure login.
+3. Logout.
+4. Password reset.
+5. Account activation.
+6. Account suspension.
+7. User profile management.
+8. Role assignment.
+9. Permission assignment.
+10. Permission revocation.
+11. Session expiry.
+12. Session revocation.
+13. Password and account security.
+14. Account recovery.
+15. Login activity tracking.
+16. Administrative audit logs.
+17. Protection against unauthorized role escalation.
+18. Proper access control for every sensitive operation.
+
+Ensure that frontend permissions and backend authorization agree.
+
+Create automated tests for every major role and unauthorized access scenario.
+
+---
+
+# 7. PHASE FIVE: STUDENT INFORMATION MANAGEMENT SYSTEM
+
+Complete the entire student management module.
+
+Include:
+
+- Student admission.
+- Online application.
+- Application review.
+- Admission approval or rejection.
+- Student registration.
+- Student biodata.
+- Student photographs.
+- Parent and guardian details.
+- Emergency contacts.
+- Medical and welfare information with appropriate access restrictions.
+- Student identification numbers.
+- Class placement.
+- Subject registration.
+- Class promotion.
+- Class transfer.
+- Student withdrawal.
+- Graduation.
+- Alumni records.
+- Student status management.
+- Student disciplinary records.
+- Attendance records.
+- Student document uploads.
+- Student academic history.
+- Student profile printing.
+- Student report generation.
+- Bulk student import.
+- Bulk student export.
+- Duplicate student detection.
+
+Ensure proper validation and protection of sensitive student information.
+
+---
+
+# 8. PHASE SIX: STAFF AND HUMAN RESOURCE MANAGEMENT
+
+Implement a complete staff management module.
+
+Include:
+
+- Staff registration.
+- Staff biodata.
+- Staff identification.
+- Staff photographs.
+- Employment records.
+- Qualifications.
+- Departments.
+- Job positions.
+- Teaching assignments.
+- Subject assignments.
+- Class assignments.
+- Staff attendance.
+- Leave applications.
+- Leave approvals.
+- Staff performance records.
+- Staff disciplinary records.
+- Staff document management.
+- Staff status management.
+- Staff promotion.
+- Staff transfer.
+- Staff termination.
+- Staff payroll integration.
+- Staff reports.
+
+Implement proper role restrictions and audit trails.
+
+---
+
+# 9. PHASE SEVEN: COMPLETE CBT AND EXAMINATION SYSTEM
+
+This is a major component and must be fully implemented.
+
+Do not consider the CBT system complete merely because students can open an examination interface.
+
+### A. Examination creation
+
+Implement:
+
+- Examination creation.
+- Examination editing.
+- Examination scheduling.
+- Examination instructions.
+- Subject selection.
+- Class selection.
+- Examination duration.
+- Opening and closing times.
+- Question categories.
+- Question difficulty levels.
+- Question bank.
+- Question approval workflow.
+- Question moderation.
+- Examination publication.
+- Examination withdrawal.
+- Examination archiving.
+
+### B. Question types
+
+Support:
+
+- Multiple-choice questions.
+- True or false.
+- Short-answer questions.
+- Fill-in-the-gap.
+- Matching questions.
+- Essay questions.
+- Structured questions.
+- Mathematics questions.
+- Chemistry questions.
+- Physics questions.
+- Questions containing diagrams.
+- Questions containing images.
+- Questions containing tables.
+- Questions containing mathematical notation.
+- Questions containing chemical equations.
+
+### C. Question media
+
+Complete:
+
+- Multiple images per question.
+- Images attached to individual answer options.
+- Images in explanations.
+- Images in shared passages.
+- Protected image storage.
+- Image previews.
+- Image removal.
+- Image reordering.
+- Image alternative text.
+- Responsive image rendering.
+- Accessible image descriptions.
+- Appropriate image compression and validation.
+
+Ensure option images remain correctly associated with their options when questions are shuffled.
+
+### D. Examination delivery
+
+Implement:
+
+- Student eligibility verification.
+- Examination assignment.
+- Examination instructions.
+- Countdown timer.
+- Automatic saving.
+- Manual saving.
+- Answer navigation.
+- Question navigation.
+- Marked-for-review questions.
+- Previous and next navigation.
+- Randomized questions.
+- Randomized answer options.
+- Section-based examinations.
+- Examination progress indicator.
+- Connection-loss handling.
+- Browser refresh recovery.
+- Session recovery.
+- Time-expiry handling.
+- Automatic submission.
+
+### E. Trusted examination lifecycle
+
+The backend must enforce:
+
+- Examination publication.
+- Examination opening and closing times.
+- Student assignment.
+- Maximum attempts.
+- Attempt creation.
+- Idempotent attempt creation.
+- Server-authoritative start time.
+- Server-authoritative submission time.
+- Examination duration.
+- Submission restrictions.
+- Prevention of unauthorized marking changes.
+- Prevention of duplicate submissions.
+- Protection against replay and manipulated requests.
+
+Implement trusted server-side transactions for sensitive examination operations. Do not depend exclusively on client-side checks or Firestore rules for complex attempt-count enforcement.
+
+### F. Examination integrity
+
+Implement appropriate protections against:
+
+- Unauthorized examination access.
+- Multiple simultaneous attempts where prohibited.
+- Manipulated examination timers.
+- Unauthorized answer changes.
+- Unauthorized result changes.
+- Duplicate submissions.
+- Invalid examination sessions.
+- Suspicious examination activity.
+
+Provide configurable integrity monitoring without claiming that browser-based monitoring can guarantee prevention of all cheating.
+
+### G. Marking and results
+
+Implement:
+
+- Automatic marking.
+- Manual marking.
+- Essay marking.
+- Negative marking.
+- Partial marking.
+- Score calculation.
+- Grade calculation.
+- Result moderation.
+- Result approval.
+- Result publication.
+- Result withdrawal.
+- Result correction with audit records.
+- Examination analysis.
+- Student performance reports.
+- Class performance reports.
+- Subject performance reports.
+- Question analysis.
+- Examination statistics.
+- Printable result sheets.
+
+Ensure that students cannot manipulate their scores or marking records.
+
+### H. CBT verification
+
+Create comprehensive automated tests covering all supported question types, examination lifecycle, timing, attempt limits, offline recovery, marking, result publication, authorization and security.
+
+---
+
+# 10. PHASE EIGHT: ACADEMIC MANAGEMENT AND LEARNING MANAGEMENT SYSTEM
+
+Implement a complete academic management system.
+
+Include:
+
+- Academic session management.
+- Term management.
+- Class management.
+- Subject management.
+- Teacher assignment.
+- Timetable creation.
+- Timetable editing.
+- Timetable conflict detection.
+- Lesson planning.
+- Scheme of work.
+- Lesson notes.
+- Teaching resources.
+- Homework.
+- Assignments.
+- Assignment submissions.
+- Assignment marking.
+- Classwork.
+- Online learning materials.
+- Learning progress.
+- Student feedback.
+- Teacher feedback.
+- Learning activities.
+- Revision resources.
+- Class announcements.
+- Course materials.
+- Digital classroom support.
+
+Ensure that teachers only manage their assigned classes and subjects unless explicitly authorized otherwise.
+
+---
+
+# 11. PHASE NINE: ATTENDANCE MANAGEMENT
+
+Complete attendance management for:
+
+- Students.
+- Teachers.
+- Non-teaching staff.
+- Classes.
+- School activities.
+- Meetings.
+
+Include:
+
+- Daily attendance.
+- Subject attendance.
+- Class attendance.
+- Attendance registers.
+- Late arrival.
+- Early departure.
+- Absence reasons.
+- Absence approval.
+- Attendance corrections.
+- Attendance history.
+- Attendance statistics.
+- Attendance reports.
+- Parent notifications.
+- Configurable attendance thresholds.
+
+Prevent unauthorized modification of attendance records and maintain an audit trail for corrections.
+
+---
+
+# 12. PHASE TEN: RESULTS, GRADING AND REPORT CARDS
+
+Implement a complete academic grading system.
+
+Include:
+
+- Continuous assessment.
+- Examination scores.
+- Assignment scores.
+- Practical scores.
+- Configurable score weighting.
+- Grade boundaries.
+- Grade descriptions.
+- Remarks.
+- Class positions where configured.
+- Subject positions where configured.
+- Average calculations.
+- Cumulative averages.
+- Promotion requirements.
+- Teacher comments.
+- Principal comments.
+- Attendance summaries.
+- Behavioural assessment.
+- Skills assessment.
+- Report card generation.
+- PDF export.
+- Printing.
+- Result approval.
+- Result publication.
+- Parent access.
+
+Ensure calculations are accurate and configurable for different schools and education systems.
+
+Do not hardcode one school's grading policy as a universal rule.
+
+---
+
+# 13. PHASE ELEVEN: SCHOOL FINANCE AND ACCOUNTING
+
+Complete the finance module as a genuine financial management system.
+
+Include:
+
+### Student billing
+
+- Fee categories.
+- Tuition fees.
+- Examination fees.
+- Development levies.
+- Transport fees.
+- Hostel fees.
+- Other school charges.
+- Student invoices.
+- Class-based fee assignment.
+- Individual fee assignment.
+- Discounts.
+- Scholarships.
+- Installments.
+- Outstanding balances.
+- Payment history.
+
+### Payments
+
+- Payment recording.
+- Payment verification.
+- Receipts.
+- Payment references.
+- Payment reversals.
+- Refunds.
+- Partial payments.
+- Payment reconciliation.
+- Payment status.
+- Duplicate payment protection.
+
+### Accounting
+
+- Chart of accounts.
+- General ledger.
+- Journal entries.
+- Income.
+- Expenses.
+- Assets.
+- Liabilities.
+- Cashbook.
+- Bank accounts.
+- Bank reconciliation.
+- Financial periods.
+- Trial balance.
+- Income statement.
+- Balance sheet.
+- Cash flow statement.
+- Financial reports.
+
+### Payroll
+
+- Staff salary structures.
+- Salary components.
+- Allowances.
+- Deductions.
+- Payroll calculations.
+- Payroll approval.
+- Payslips.
+- Payroll reports.
+
+### Financial security
+
+- Prevent unauthorized financial changes.
+- Maintain immutable or properly controlled financial audit records.
+- Use idempotent payment processing.
+- Never trust a payment-success message from the frontend.
+- Verify payment notifications through trusted provider-side verification or signed webhooks.
+- Protect against duplicate transactions.
+- Implement proper reconciliation procedures.
+
+Do not claim payment gateway integration is live until credentials, webhook verification and real provider testing are completed.
+
+---
+
+# 14. PHASE TWELVE: LIBRARY MANAGEMENT
+
+Complete the library module.
+
+Include:
+
+- Book registration.
+- Book categories.
+- Authors.
+- Publishers.
+- ISBN.
+- Book copies.
+- Barcode support.
+- Student borrowing.
+- Staff borrowing.
+- Borrowing limits.
+- Loan periods.
+- Renewals.
+- Returns.
+- Overdue books.
+- Fine calculation.
+- Fine billing.
+- Lost books.
+- Damaged books.
+- Book reservations.
+- Borrowing history.
+- Library inventory.
+- Library reports.
+
+Verify that book availability, loan records, fines and financial billing remain consistent.
+
+Fix all outstanding browser acceptance failures related to borrowing limits, returning books and overdue fine calculations.
+
+---
+
+# 15. PHASE THIRTEEN: GOOGLE DRIVE AND DOCUMENT MANAGEMENT
+
+Complete the protected Google Drive integration.
+
+Implement and verify:
+
+- Secure file upload.
+- Secure file download.
+- File metadata storage.
+- File ownership.
+- School ownership.
+- File access control.
+- File preview.
+- File deletion.
+- File replacement.
+- Duplicate detection.
+- File integrity verification.
+- File size validation.
+- File type validation.
+- Upload progress.
+- Download errors.
+- Upload retry.
+- Protected image loading.
+- Document search.
+- Document categorization.
+- Document audit logs.
+
+### Google Apps Script gateway
+
+Verify:
+
+- Exact parent-origin validation.
+- Nonce validation.
+- Secure postMessage communication.
+- Server-side file validation.
+- File size limits.
+- MIME-type validation.
+- File signature validation.
+- Authentication and authorization.
+- Proper error handling.
+- Safe failure when origins are not authorized.
+
+Document the complete deployment procedure.
+
+Never use unrestricted wildcard origins as a production security workaround.
+
+**Important:** Live Google Drive verification requires the owner's actual deployment and authorized Google account. Clearly distinguish automated mock tests from live integration tests.
+
+Investigate and resolve the existing browser acceptance failures T1–T6.
+
+---
+
+# 16. PHASE FOURTEEN: PARENT AND GUARDIAN PORTAL
+
+Implement:
+
+- Parent registration and invitation.
+- Parent authentication.
+- Child linking.
+- Multiple-child support.
+- Student profiles.
+- Academic results.
+- Attendance.
+- Fee balances.
+- Payment records.
+- School announcements.
+- Teacher communications.
+- Homework and assignments.
+- Report card access.
+- Notifications.
+- Contact information updates.
+
+A parent must only access children explicitly linked to their authorized account.
+
+---
+
+# 17. PHASE FIFTEEN: COMMUNICATION AND NOTIFICATIONS
+
+Implement a centralized notification system.
+
+Support:
+
+- In-app notifications.
+- Email notifications.
+- SMS integration where configured.
+- WhatsApp integration where legally and technically supported.
+- Parent notifications.
+- Student notifications.
+- Staff notifications.
+- Administrative announcements.
+- Examination reminders.
+- Fee reminders.
+- Attendance alerts.
+- Assignment reminders.
+- Event reminders.
+- Payment confirmations.
+
+Include:
+
+- Notification preferences.
+- Delivery status.
+- Retry handling.
+- Duplicate prevention.
+- Notification logs.
+- Templates.
+- School-specific branding.
+
+Do not display a notification as successfully delivered when the provider has not confirmed delivery.
+
+---
+
+# 18. PHASE SIXTEEN: OTHER SCHOOL OPERATIONS
+
+Inspect the existing codebase and complete all unfinished school operation modules, including:
+
+### Transport management
+- Vehicles.
+- Drivers.
+- Routes.
+- Stops.
+- Student assignments.
+- Transport fees.
+- Vehicle maintenance.
+- Transport reports.
+
+### Hostel management
+- Hostels.
+- Rooms.
+- Beds.
+- Student allocation.
+- Room transfers.
+- Hostel fees.
+- Hostel attendance.
+- Hostel reports.
+
+### Discipline and welfare
+- Behaviour records.
+- Incidents.
+- Investigations.
+- Disciplinary actions.
+- Counselling records.
+- Parent communication.
+- Restricted access.
+
+### Inventory and procurement
+- School assets.
+- Inventory categories.
+- Stock records.
+- Purchases.
+- Suppliers.
+- Purchase requests.
+- Approval workflows.
+- Stock movements.
+- Asset maintenance.
+- Inventory reports.
+
+### Certificates and documents
+- Certificates.
+- Testimonials.
+- Transcripts.
+- Admission letters.
+- Identification cards.
+- Official school documents.
+- Document templates.
+- Verification records.
+
+### School calendar
+- Academic calendar.
+- School events.
+- Holidays.
+- Meetings.
+- Examination schedules.
+- Reminders.
+
+Each module must be integrated with authentication, tenant isolation, permissions, reporting and audit logging.
+
+---
+
+# 19. PHASE SEVENTEEN: PLATFORM ADMINISTRATION AND SAAS MANAGEMENT
+
+Complete the platform-level administration system.
+
+Include:
+
+- School onboarding.
+- School verification.
+- School management.
+- Subscription plans.
+- Subscription status.
+- Feature entitlements.
+- Usage limits.
+- Subscription expiry.
+- Renewal.
+- Payment verification.
+- School suspension.
+- School reactivation.
+- Platform statistics.
+- Usage monitoring.
+- Administrative audit logs.
+- Platform configuration.
+- Support management.
+- Support requests.
+- Support resolution.
+- System announcements.
+
+Ensure school-level administrators cannot access platform-level privileges.
+
+Verify the outstanding support workflow browser tests.
+
+---
+
+# 20. PHASE EIGHTEEN: OFFLINE FUNCTIONALITY AND DATA RECOVERY
+
+Complete offline functionality.
+
+Implement:
+
+- Offline detection.
+- Offline status indicators.
+- Pending-operation tracking.
+- Failed-operation tracking.
+- Retry operations.
+- Conflict detection.
+- Conflict resolution.
+- Data synchronization.
+- Synchronization status.
+- Safe application recovery.
+- Persistent failed-operation records.
+- Protection against duplicate writes.
+- Recovery after browser refresh.
+- Recovery after network restoration.
+
+Do not silently discard failed operations.
+
+Clearly distinguish:
+
+- Pending operations.
+- Successfully synchronized operations.
+- Permanently failed operations.
+- Operations requiring user intervention.
+
+Verify that offline CBT answers are not falsely reported as saved and that expired examination submissions are handled through an explicit, auditable recovery policy.
+
+---
+
+# 21. PHASE NINETEEN: SECURITY AND PRIVACY
+
+Conduct a professional security review.
+
+### Authentication security
+
+- Secure session management.
+- Password protection.
+- Session expiration.
+- Session revocation.
+- Account recovery.
+- Brute-force protection.
+- Rate limiting.
+- Unauthorized login detection.
+
+### Database security
+
+- Firestore security rules.
+- Tenant isolation.
+- Role validation.
+- Ownership validation.
+- Field-level restrictions.
+- Protection against privilege escalation.
+- Protection against unauthorized reads and writes.
+- Protection against manipulated timestamps.
+- Protection against unauthorized financial operations.
+- Protection against unauthorized examination marking.
+
+### Application security
+
+- Input validation.
+- Output encoding.
+- Cross-site scripting protection.
+- Cross-site request forgery protection where applicable.
+- Content Security Policy.
+- Secure HTTP headers.
+- File upload security.
+- Secure error handling.
+- Dependency vulnerability assessment.
+- Secret management.
+- API abuse prevention.
+
+### Privacy
+
+Assess applicable requirements under:
+
+- Nigeria Data Protection Act.
+- GDPR where applicable.
+- FERPA where applicable.
+- COPPA where applicable.
+
+Implement appropriate:
+
+- Privacy notices.
+- Consent management.
+- Data access procedures.
+- Data correction procedures.
+- Data export.
+- Data retention.
+- Data deletion.
+- Data minimization.
+- Sensitive-data restrictions.
+- Breach response procedures.
+
+Do not claim legal compliance merely because documentation exists. Identify requirements that require legal or organizational review.
+
+### Security documentation
+
+Produce:
+
+- Threat model.
+- Security architecture.
+- Data inventory.
+- Access-control matrix.
+- Incident response procedure.
+- Backup and recovery policy.
+- Privacy and retention policy.
+
+---
+
+# 22. PHASE TWENTY: ACCESSIBILITY AND INTERNATIONALIZATION
+
+Improve the application to meet recognized accessibility standards.
+
+Target WCAG 2.2 AA where practical.
+
+Verify:
+
+- Keyboard navigation.
+- Screen reader support.
+- Form labels.
+- Accessible dialogs.
+- Accessible tables.
+- Colour contrast.
+- Focus indicators.
+- Alternative text.
+- Accessible error messages.
+- Responsive text.
+- Accessible navigation.
+- Accessible CBT controls.
+
+Implement a localization architecture that supports:
+
+- English.
+- Additional configurable languages.
+- Locale-aware dates.
+- Locale-aware numbers.
+- Currency formatting.
+- Time zones.
+- School-specific regional settings.
+
+Ensure Nigeria-specific configurations are supported without restricting the platform to Nigeria alone.
+
+---
+
+# 23. PHASE TWENTY-ONE: PERFORMANCE AND SCALABILITY
+
+Review and optimize:
+
+- Firestore query efficiency.
+- Database indexes.
+- Pagination.
+- Large student lists.
+- Large examination question banks.
+- File loading.
+- Image loading.
+- Dashboard performance.
+- Report generation.
+- Caching.
+- Bundle size.
+- Memory usage.
+- Repeated network requests.
+- Slow screens.
+- Mobile performance.
+
+Introduce appropriate monitoring and performance testing.
+
+Test realistic school sizes and concurrent usage.
+
+Do not introduce caching that exposes one school's private information to another school.
+
+---
+
+# 24. PHASE TWENTY-TWO: BACKUP AND DISASTER RECOVERY
+
+Implement and document:
+
+- Database backup procedures.
+- File backup procedures.
+- Backup schedules.
+- Backup retention.
+- Restore procedures.
+- Recovery testing.
+- Data integrity checks.
+- Disaster recovery procedures.
+- Recovery time objectives.
+- Recovery point objectives.
+
+A backup process is not complete until restoration has been tested.
+
+---
+
+# 25. PHASE TWENTY-THREE: TESTING AND QUALITY ASSURANCE
+
+This phase is compulsory.
+
+Run and fix the entire test suite.
+
+### A. Unit tests
+
+Test:
+
+- Core business logic.
+- CBT calculations.
+- Grading.
+- Attendance.
+- Library.
+- Finance.
+- Offline queue.
+- File validation.
+- Permission checks.
+- Date and time calculations.
+
+### B. Integration tests
+
+Test:
+
+- Firebase authentication.
+- Firestore.
+- Security rules.
+- Cloud Functions where implemented.
+- Google Apps Script gateway.
+- File storage.
+- Payment processing.
+- Notifications.
+- Cross-module operations.
+
+### C. End-to-end tests
+
+Test complete user journeys for:
+
+- School registration.
+- School administration.
+- Student admission.
+- Staff registration.
+- Class creation.
+- Subject assignment.
+- Timetable creation.
+- Attendance.
+- CBT examination creation.
+- Student examination.
+- Automatic marking.
+- Manual marking.
+- Result publication.
+- Fee billing.
+- Payment recording.
+- Library borrowing.
+- Book returns.
+- Fine billing.
+- File uploads.
+- File downloads.
+- Parent portal.
+- Notifications.
+- Support requests.
+- Subscription management.
+
+### D. Existing browser acceptance failures
+
+Explicitly investigate and resolve these previously reported failures:
+
+1. H1 — Settings saved and brand colour applied live.
+2. H2 — Insecure logo URL and invalid timezone rejected.
+3. H3 — Settings persisted correctly on the school record.
+4. L2 — Borrowing limit and unknown borrower enforced.
+5. L3 — Returning a book restores availability.
+6. T1 — Upload through gateway and verify stored metadata and file hash.
+7. T2 — Duplicate file detection.
+8. T3 — Invalid file type and oversized upload rejection.
+9. T4 — Download through the gateway.
+10. T6 — Delete through the gateway.
+11. V6 — Support request sent and resolved.
+12. AF1 — Overdue return calculates the correct fine and posts the finance bill.
+
+These are historical failures, not assumptions about the latest run. Re-run the current test suite and verify their actual status.
+
+### E. CI/CD
+
+Ensure the GitHub Actions workflows perform:
+
+- Dependency installation.
+- Syntax validation.
+- Unit tests.
+- Integration tests.
+- Firestore emulator tests.
+- Browser tests.
+- Security checks.
+- Dependency audits.
+- Build validation.
+- Deployment checks.
+
+Resolve failing or unstable workflows.
+
+Do not ignore a failing test merely to obtain a green workflow.
+
+### F. Test evidence
+
+For every completed test suite, record:
+
+- Test command.
+- Test date.
+- Commit SHA.
+- Number of tests.
+- Number passed.
+- Number failed.
+- Skipped tests.
+- Environment.
+- Relevant logs.
+
+Separate mocked integration results from actual provider tests.
+
+---
+
+# 26. PHASE TWENTY-FOUR: DOCUMENTATION
+
+Create or update professional documentation covering:
+
+1. Project overview.
+2. Application architecture.
+3. Installation.
+4. Local development.
+5. Firebase setup.
+6. Firestore configuration.
+7. Security rules deployment.
+8. Google Apps Script deployment.
+9. Google Drive authorization.
+10. Environment variables.
+11. User roles.
+12. School onboarding.
+13. Database structure.
+14. Module usage.
+15. CBT administration.
+16. Finance operations.
+17. Payment integration.
+18. Notification configuration.
+19. Backup and restoration.
+20. Troubleshooting.
+21. Testing.
+22. Production deployment.
+23. Maintenance.
+24. Security procedures.
+
+Include clear setup instructions for an administrator who is not a professional software developer.
+
+---
+
+# 27. PHASE TWENTY-FIVE: DEPLOYMENT AND PRODUCTION READINESS
+
+Prepare the application for production.
+
+Verify:
+
+- Production build.
+- Correct environment configuration.
+- Firebase production configuration.
+- Firestore indexes.
+- Firestore security rules.
+- Cloud Functions deployment where applicable.
+- Google Apps Script deployment.
+- Authorized Drive origins.
+- Secure domain configuration.
+- HTTPS.
+- Security headers.
+- Error monitoring.
+- Logging.
+- Backup configuration.
+- Performance.
+- Database access.
+- Authentication.
+- User permissions.
+- Application recovery.
+
+Do not deploy destructive database migrations without a backup and a documented rollback procedure.
+
+Do not expose secrets in frontend files or GitHub.
+
+Do not claim live deployment verification when the required owner credentials or external service authorization have not been supplied.
+
+---
+
+# 28. PHASE TWENTY-SIX: FINAL PRODUCT REVIEW
+
+Conduct a final systematic review of every module.
+
+For each feature, verify:
+
+1. The interface exists.
+2. The interface is usable.
+3. The backend operation works.
+4. Data is saved correctly.
+5. Data is retrieved correctly.
+6. Permissions are enforced.
+7. Validation works.
+8. Errors are handled.
+9. The feature works on mobile.
+10. Automated tests exist.
+11. The feature is documented.
+12. Integration with related modules works.
+
+Check for:
+
+- Dead buttons.
+- Broken links.
+- Incomplete forms.
+- Placeholder content.
+- Fake data.
+- Hardcoded credentials.
+- Duplicate logic.
+- Inconsistent data structures.
+- Unhandled exceptions.
+- Security weaknesses.
+- Missing database indexes.
+- Incomplete modules.
+- Incorrect calculations.
+- Inaccurate status messages.
+
+---
+
+# 29. FINAL DELIVERY REQUIREMENTS
+
+The project is not considered complete merely because code has been committed.
+
+Deliver the following:
+
+### A. Updated GitHub repository
+
+- All verified changes committed to the implementation branch.
+- Meaningful commit history.
+- Updated README.
+- Updated technical documentation.
+- Updated implementation tracker.
+- Passing CI checks.
+- No accidental changes to the main branch.
+
+### B. Complete project package
+
+Prepare a complete downloadable ZIP containing the actual project source, required configuration templates, documentation, tests and deployment instructions.
+
+Exclude:
+
+- API secrets.
+- Private credentials.
+- Firebase service-account private keys.
+- Personal access tokens.
+- Temporary files.
+- Unnecessary build caches.
+
+Include a clear `.env.example` or equivalent configuration template.
+
+### C. Final implementation report
+
+Create a detailed report with the following columns:
+
+| Module | Implementation status | Tests passed | Outstanding issues | Evidence |
+|---|---|---|---|---|
+
+Use only these status labels:
+
+- Complete and verified.
+- Implemented but not fully verified.
+- Partially implemented.
+- Not implemented.
+- Blocked by external access or credentials.
+
+### D. Outstanding external requirements
+
+List any task that genuinely requires the owner's participation, including:
+
+- Firebase project access.
+- Google Apps Script authorization.
+- Google Drive authorization.
+- Payment gateway credentials.
+- SMS or WhatsApp provider credentials.
+- Production domain access.
+- Legal and organizational approval.
+
+For each external dependency, explain exactly what the owner must do.
+
+Do not use external access limitations as an excuse to leave unrelated development unfinished.
+
+### E. Final acceptance criteria
+
+The project may only be described as production-ready when:
+
+1. All committed application features have been audited.
+2. All agreed modules have been implemented.
+3. All critical security controls are in place.
+4. Tenant isolation has been tested.
+5. All critical automated tests pass.
+6. All browser acceptance tests pass.
+7. All critical user journeys work.
+8. No critical or high-severity known defects remain unresolved.
+9. Documentation is complete.
+10. Deployment instructions are accurate.
+11. Backup and restoration have been verified.
+12. External integrations have been tested to the extent permitted by available credentials.
+13. The final package has been generated and checked.
+14. The implementation tracker accurately reflects the actual state.
+
+---
+
+# 30. NON-NEGOTIABLE WORKING RULES
+
+- Do not stop after producing an audit.
+- Do not return only a roadmap.
+- Do not deliver only a few selected modules.
+- Do not implement screens without their backend operations.
+- Do not use mock data as a substitute for production functionality.
+- Do not hide errors.
+- Do not suppress failing tests.
+- Do not mark incomplete modules as complete.
+- Do not sacrifice security to make a feature work.
+- Do not introduce unnecessary paid dependencies.
+- Prefer free and open-source solutions where technically appropriate.
+- Preserve existing working functionality.
+- Keep the implementation maintainable.
+- Do not claim to have performed actions that were not actually performed.
+- Do not merge the implementation branch without approval.
+
+**When a feature is too large to complete in one development cycle, break it into working, testable implementation milestones. Continue with the next milestone rather than presenting the entire project as finished.**
+
+# FINAL INSTRUCTION
+
+Your responsibility is to transform ScholarSuite from its current repository state into a genuinely complete, integrated, secure, reliable and professionally deployable school ERP platform.
+
+Inspect first. Implement actual functionality. Integrate modules. Test everything. Fix failures. Verify the results. Update documentation. Package the completed project.
+
+The final response must clearly distinguish between:
+
+- What was genuinely completed.
+- What was tested and passed.
+- What was implemented but not fully verified.
+- What remains incomplete.
+- What requires the owner's external authorization.
+
+**Do not tell the owner that ScholarSuite is complete until the evidence demonstrates that it is complete.**

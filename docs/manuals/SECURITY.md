@@ -1,0 +1,4 @@
+# Security overview
+Authentication uses Firebase Auth (email verification, password policy, password reset). Authorization is enforced in `firestore.rules`: strict `/schools/{schoolId}` tenant isolation, active membership, school status and subscription expiry/grace checks, package feature flags, assigned-class scoping, single-use parent link codes (`parentInvites`), append-only payments & audit logs, locked scores, isolated CBT `examKeys`, and owner-only platform administration.
+
+All Google Drive operations flow through `app/upload.js` and `google-apps-script/Code.gs` using the user's Firebase ID token—users never see Google OAuth prompts, and Drive file IDs are delivered as authenticated protected blobs rather than public links. **Note: `npm run test:rules` requires Java + Firebase Emulator Suite and must be executed before production deployment.**
